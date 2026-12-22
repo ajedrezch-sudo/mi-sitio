@@ -1753,6 +1753,7 @@
     <footer style="background: var(--bg-primary); border-top: 1px solid var(--border-primary); padding: 2rem 0;">
         <div class="container">
             <div style="text-align: center; color: var(--text-muted); font-size: var(--font-size-sm);">
+                <p style="margin-bottom: 0.5rem; opacity: 0.8;">&copy; <span class="anio"></span> Club de Ajedrez Lago Puelo</p>
                 <p style="margin-bottom: 0.5rem; opacity: 0.8;">
                     Sitio web creado y diseñado por
                 </p>
@@ -1831,5 +1832,6 @@
             document.body.classList.add('touch-device');
         }
     </script>
+    <script>document.querySelectorAll(".anio").forEach(function(e){e.textContent=new Date().getFullYear();});</script>
 </body>
 </html>

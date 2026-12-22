@@ -183,45 +183,6 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 
-        // Modal functions
-        function showSchedule() {
-            document.getElementById('scheduleModal').classList.add('show');
-        }
-
-        function showPrizes() {
-            document.getElementById('prizesModal').classList.add('show');
-        }
-
-        function closeModal(modalId) {
-            document.getElementById(modalId).classList.remove('show');
-        }
-
-        // Close modal when clicking outside
-        window.onclick = function(event) {
-            const scheduleModal = document.getElementById('scheduleModal');
-            const prizesModal = document.getElementById('prizesModal');
-            
-            if (event.target === scheduleModal) {
-                scheduleModal.classList.remove('show');
-            }
-            if (event.target === prizesModal) {
-                prizesModal.classList.remove('show');
-            }
-        }
-
-        // Placeholder functions for existing buttons
-        function showRegistration() {
-            alert('Función de inscripción - Por implementar');
-        }
-
-        function showRules() {
-            alert('Bases del torneo - Por implementar');
-        }
-
-        function showPlayers() {
-            alert('Jugadores inscriptos - Por implementar');
-        }
-
         // Close modal with Escape key
         document.addEventListener('keydown', function(event) {
             if (event.key === 'Escape') {
