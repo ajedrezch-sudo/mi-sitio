@@ -137,34 +137,6 @@ nav ul li a:hover {
     margin: 1rem;
 }
 
-/* Partners Section */
-.partners {
-    padding: 40px 50px;
-    background-color: var(--primary-color);
-    text-align: center;
-}
-
-.partners-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 2rem;
-}
-
-.partner {
-    filter: grayscale(100%) brightness(1.5);
-    opacity: 0.7;
-    transition: all 0.3s;
-    width: 130px;
-}
-
-.partner:hover {
-    filter: grayscale(0%) brightness(1);
-    opacity: 1;
-}
-
-
         .btn-small {
             padding: 0.4rem 0.8rem;
             font-size: 0.8rem;
@@ -659,9 +631,6 @@ footer {
         order: -1;
     }
 
-    .partners {
-        padding: 40px 10px;
-    }
     .ranking {
         padding: 40px 10px;
     }
